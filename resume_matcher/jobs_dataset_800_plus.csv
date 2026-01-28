@@ -1,0 +1,57 @@
+job_id,job_title,required_skills,experience_range,job_domain
+1,Intern Junior Software Developer,"Java, SQL, Git, OOP",0-1 years,IT
+2,Junior Software Developer,"Java, SQL, Git, OOP",0-2 years,IT
+3,Junior Software Developer,"Java, SQL, Git, OOP",1-3 years,IT
+4,Senior Junior Software Developer,"Java, SQL, Git, OOP",3-6 years,IT
+5,Lead Junior Software Developer,"Java, SQL, Git, OOP",5-8 years,IT
+6,Intern Python Developer,"Python, Django, REST API, Git",0-1 years,IT
+7,Junior Python Developer,"Python, Django, REST API, Git",0-2 years,IT
+8,Python Developer,"Python, Django, REST API, Git",1-3 years,IT
+9,Senior Python Developer,"Python, Django, REST API, Git",3-6 years,IT
+10,Lead Python Developer,"Python, Django, REST API, Git",5-8 years,IT
+11,Intern Data Analyst,"SQL, Excel, Python, Data Analysis",0-1 years,IT
+12,Junior Data Analyst,"SQL, Excel, Python, Data Analysis",0-2 years,IT
+13,Data Analyst,"SQL, Excel, Python, Data Analysis",1-3 years,IT
+14,Senior Data Analyst,"SQL, Excel, Python, Data Analysis",3-6 years,IT
+15,Lead Data Analyst,"SQL, Excel, Python, Data Analysis",5-8 years,IT
+16,Intern Senior Data Analyst,"SQL, Excel, Power BI, Data Visualization",0-1 years,IT
+17,Junior Senior Data Analyst,"SQL, Excel, Power BI, Data Visualization",0-2 years,IT
+18,Senior Data Analyst,"SQL, Excel, Power BI, Data Visualization",1-3 years,IT
+19,Senior Data Analyst,"SQL, Excel, Power BI, Data Visualization",3-6 years,IT
+20,Lead Senior Data Analyst,"SQL, Excel, Power BI, Data Visualization",5-8 years,IT
+21,Intern Machine Learning Engineer,"Python, Machine Learning, Pandas, Scikit-learn",0-1 years,IT
+22,Junior Machine Learning Engineer,"Python, Machine Learning, Pandas, Scikit-learn",0-2 years,IT
+23,Machine Learning Engineer,"Python, Machine Learning, Pandas, Scikit-learn",1-3 years,IT
+24,Senior Machine Learning Engineer,"Python, Machine Learning, Pandas, Scikit-learn",3-6 years,IT
+25,Lead Machine Learning Engineer,"Python, Machine Learning, Pandas, Scikit-learn",5-8 years,IT
+26,Intern Backend Developer,"Java, Spring Boot, Microservices, SQL",0-1 years,IT
+27,Junior Backend Developer,"Java, Spring Boot, Microservices, SQL",0-2 years,IT
+28,Backend Developer,"Java, Spring Boot, Microservices, SQL",1-3 years,IT
+29,Senior Backend Developer,"Java, Spring Boot, Microservices, SQL",3-6 years,IT
+30,Lead Backend Developer,"Java, Spring Boot, Microservices, SQL",5-8 years,IT
+31,Intern Frontend Developer,"HTML, CSS, JavaScript, React",0-1 years,IT
+32,Junior Frontend Developer,"HTML, CSS, JavaScript, React",0-2 years,IT
+33,Frontend Developer,"HTML, CSS, JavaScript, React",1-3 years,IT
+34,Senior Frontend Developer,"HTML, CSS, JavaScript, React",3-6 years,IT
+35,Lead Frontend Developer,"HTML, CSS, JavaScript, React",5-8 years,IT
+36,Intern Full Stack Developer,"JavaScript, React, Node.js, MongoDB",0-1 years,IT
+37,Junior Full Stack Developer,"JavaScript, React, Node.js, MongoDB",0-2 years,IT
+38,Full Stack Developer,"JavaScript, React, Node.js, MongoDB",1-3 years,IT
+39,Senior Full Stack Developer,"JavaScript, React, Node.js, MongoDB",3-6 years,IT
+40,Lead Full Stack Developer,"JavaScript, React, Node.js, MongoDB",5-8 years,IT
+41,Intern DevOps Engineer,"Linux, Docker, Kubernetes, AWS",0-1 years,IT
+42,Junior DevOps Engineer,"Linux, Docker, Kubernetes, AWS",0-2 years,IT
+43,DevOps Engineer,"Linux, Docker, Kubernetes, AWS",1-3 years,IT
+44,Senior DevOps Engineer,"Linux, Docker, Kubernetes, AWS",3-6 years,IT
+45,Lead DevOps Engineer,"Linux, Docker, Kubernetes, AWS",5-8 years,IT
+46,Intern Cloud Engineer,"AWS, Terraform, Linux, Bash",0-1 years,IT
+47,Junior Cloud Engineer,"AWS, Terraform, Linux, Bash",0-2 years,IT
+48,Cloud Engineer,"AWS, Terraform, Linux, Bash",1-3 years,IT
+49,Senior Cloud Engineer,"AWS, Terraform, Linux, Bash",3-6 years,IT
+50,Lead Cloud Engineer,"AWS, Terraform, Linux, Bash",5-8 years,IT
+51,Intern Digital Marketing Executive,"Digital Marketing, SEO, Google Analytics, Social Media Marketing",0-1 years,Marketing
+52,Junior Digital Marketing Executive,"Digital Marketing, SEO, Google Analytics, Social Media Marketing",0-2 years,Marketing
+53,Digital Marketing Executive,"Digital Marketing, SEO, Google Analytics, Social Media Marketing",1-3 years,Marketing
+54,Senior Digital Marketing Executive,"Digital Marketing, SEO, Google Analytics, Social Media Marketing",3-6 years,Marketing
+55,Lead Digital Marketing Executive,"Digital Marketing, SEO, Google Analytics, Social Media Marketing",5-8 years,Marketing
+

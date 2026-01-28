@@ -1,0 +1,7 @@
+job_id,job_title,required_skills,minimum_skill_match_percentage,experience_level,job_type
+1,Python Developer,"python, django, rest api, git, sql",70,Fresher,IT
+2,Data Analyst,"excel, sql, python, matplotlib, statistics",65,Fresher,IT
+3,Web Developer,"html, css, javascript, react, git",60,Fresher,IT
+4,HR Executive,"communication, recruitment, ms office, hr policies",50,Fresher,Non-IT
+5,Support Engineer,"troubleshooting, windows, networking, customer service",50,Fresher,IT
+
